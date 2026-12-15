@@ -1,0 +1,22 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:DescribeTable",
+        "dynamodb:GetItem",
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:Query",
+        "dynamodb:Scan"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:ap-south-1:ACCOUNT_ID:table/BloodBridgeUsers",
+        "arn:aws:dynamodb:ap-south-1:ACCOUNT_ID:table/BloodBridgeRequests",
+        "arn:aws:dynamodb:ap-south-1:ACCOUNT_ID:table/BloodBridgeInventory"
+      ]
+    }
+  ]
+}

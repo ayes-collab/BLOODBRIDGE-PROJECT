@@ -1,0 +1,1 @@
+Use Ubuntu EC2, attach a least-privilege IAM instance role, install Python/Node/Nginx, configure `.env`, install backend requirements, build frontend with `VITE_API_URL=/api`, run Gunicorn using the systemd unit, configure Nginx, point DNS to EC2 and enable HTTPS with Certbot. Restrict SSH and verify `/api/health` plus role workflows.
